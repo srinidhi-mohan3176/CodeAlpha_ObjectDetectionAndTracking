@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Model weights (downloaded automatically)
+*.pt
+*.onnx
+
+# Generated videos and temporary files
+outputs/*
+!outputs/.gitkeep
+*.raw.mp4
+*.tmp
+
+# Editor, OS and secrets
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.streamlit/secrets.toml
